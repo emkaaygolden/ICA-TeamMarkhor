@@ -1,6 +1,6 @@
 # TeamMarkhor-ICA
 
-**ICA Research Project | IBA Karachi | 2026**
+**ICA Research Project | IBA Karachi | Fall 2026**
 
 ## Research Question
 
@@ -35,7 +35,7 @@ TeamMarkhor-ICA/
 └── .gitignore
 ```
 
-## Current Progress
+## Research Workflow
 
 - [x] Data loading and exploration
 - [x] Data cleaning
@@ -101,4 +101,4 @@ The notebook saves the following figures in `graphs/`:
 - Masroor Karim Golden (Leader)
 - Zoya Shahzad (Spokesperson)
 - Shabir Didar
-- Mosawer Mobejo
+- Mosawer Mubejo
