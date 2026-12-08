@@ -30,6 +30,8 @@ TeamMarkhor-ICA/
 ├── notebooks/
 │   └── work.ipynb
 ├── poster/
+├── report/
+│   └── report.pdf
 ├── README.md
 ├── requirements.txt
 └── .gitignore
@@ -95,7 +97,9 @@ The notebook saves the following figures in `graphs/`:
 - `province_rural_urban.png`
 - `provincial_comparison.png`
 - `overall_rural_urban.png`
-
+- `overall_school_status_donut.png`
+- `rural_urban_gap.png `
+- `age_distribution.png`
 
 ## TeamMarkhor
 - Masroor Karim Golden (Leader)
